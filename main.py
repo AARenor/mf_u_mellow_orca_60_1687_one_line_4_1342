@@ -5,7 +5,7 @@ TEXT = "The coffee is in the cupboard and the filter is in the sink, so your two
 
 
 def output_dir() -> str:
-    return os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR") or "/output"
 
 
 def main() -> None:
